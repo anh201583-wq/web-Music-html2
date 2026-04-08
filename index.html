@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Web Music</title>
+
+<style>
+
+body{
+margin:0;
+background:#2b2b2b;
+color:white;
+font-family:Arial;
+}
+
+header{
+background:#1f1f1f;
+padding:20px;
+text-align:center;
+font-size:30px;
+}
+
+.container{
+display:flex;
+height:90vh;
+}
+
+.left{
+width:30%;
+border-right:2px solid white;
+padding:20px;
+}
+
+.right{
+width:70%;
+padding:20px;
+}
+
+a{
+display:block;
+padding:10px;
+color:white;
+text-decoration:none;
+border-bottom:1px solid gray;
+}
+
+a:hover{
+background:#3a3a3a;
+}
+
+iframe{
+margin-top:20px;
+border-radius:10px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+🎵 My Music Website 🎵
+</header>
+
+<div class="container">
+
+<div class="left">
+
+<h2>Danh sách bài hát</h2>
+
+<a href="https://www.youtube.com/embed/kffacxfA7G4?autoplay=1" target="music">
+Justin Bieber - Baby
+</a>
+
+<a href="https://www.youtube.com/embed/M7xx0WejDV4?autoplay=1" target="music">
+DAVID Laid - OUTSIDE (SLOWED + REVERB)
+</a>
+
+<a href="https://www.youtube.com/embed/RgKAFK5djSk?autoplay=1" target="music">
+Charlie Puth - See You Again
+</a>
+
+</div>
+
+<div class="right">
+
+<h2>Video</h2>
+
+<iframe name="music"
+width="100%"
+height="400"
+frameborder="0"
+allow="autoplay; encrypted-media"
+allowfullscreen>
+</iframe>
+
+</div>
+
+</div>
+
+</body>
+</html>
